@@ -1,6 +1,8 @@
 # كيان
 
-Android wrapper app for كيان (Abu Kayan): opens the published page full screen, RTL, no browser chrome.
+Android wrapper app for كيان (Abu Kayan): opens the published page full screen, Arabic RTL, no browser chrome.
 
-The Android project lives in `project.tar.gz`. The workflow unpacks it and builds a debug-signed APK,
-then attaches it to a release so it can be downloaded and installed directly.
+- `app/src/main/java/com/abukayan/app/MainActivity.java` - the WebView shell
+- `.github/workflows/build.yml` - builds a debug APK and attaches it to a release
+
+Install the APK directly on the phone (Android will ask once to allow installs from this source).

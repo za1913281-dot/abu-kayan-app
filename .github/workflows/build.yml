@@ -13,9 +13,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Unpack the Android project
-        run: tar xzf project.tar.gz
-
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
