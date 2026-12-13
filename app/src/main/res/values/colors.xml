@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_background">#0A080C</color>
+    <color name="ic_launcher_background">#0A080C</color>
+    <color name="ic_launcher_accent">#86C8B4</color>
+</resources>
